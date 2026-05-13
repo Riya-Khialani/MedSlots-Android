@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Toolbar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@color/teal_primary"
+            android:gravity="center"
+            android:paddingHorizontal="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Doctor Profile"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:visibility="gone"
+            android:indeterminateTint="@color/teal_primary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Profile Image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp">
+
+                <FrameLayout
+                    android:layout_width="100dp"
+                    android:layout_height="100dp">
+
+                    <ImageView
+                        android:id="@+id/ivProfileImage"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:src="@android:drawable/ic_menu_myplaces"
+                        android:background="@drawable/circle_teal"
+                        android:padding="20dp"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Profile" />
+
+                    <ImageView
+                        android:id="@+id/btnChangePhoto"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_gravity="bottom|end"
+                        android:background="@drawable/circle_teal"
+                        android:src="@android:drawable/ic_menu_camera"
+                        android:padding="6dp"
+                        android:contentDescription="Change Photo" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tap to view, hold to change"
+                    android:textColor="@color/grey_600"
+                    android:textSize="12sp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Professional Info Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Professional Information"
+                        android:textColor="@color/teal_primary"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="@color/teal_primary" android:layout_marginVertical="8dp" />
+
+                    <TextView android:id="@+id/tvName" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp" />
+                    <TextView android:id="@+id/tvSpecialization" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp"
+                        android:drawableEnd="@android:drawable/ic_menu_edit" android:drawablePadding="8dp" />
+                    <TextView android:id="@+id/tvQualification" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp"
+                        android:drawableEnd="@android:drawable/ic_menu_edit" android:drawablePadding="8dp" />
+                    <TextView android:id="@+id/tvExperience" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp"
+                        android:drawableEnd="@android:drawable/ic_menu_edit" android:drawablePadding="8dp" />
+                    <TextView android:id="@+id/tvEmail" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp" />
+                    <TextView android:id="@+id/tvPhone" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp" />
+                    <TextView android:id="@+id/tvClinic" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp"
+                        android:drawableEnd="@android:drawable/ic_menu_edit" android:drawablePadding="8dp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Availability Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Availability Schedule"
+                        android:textColor="@color/teal_primary"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp"
+                        android:background="@color/teal_primary" android:layout_marginVertical="8dp" />
+
+                    <TextView android:id="@+id/tvAvailToday" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp" />
+                    <TextView android:id="@+id/tvAvailTomorrow" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="4dp"
+                        android:drawableEnd="@android:drawable/ic_menu_edit" android:drawablePadding="8dp" />
+                    <TextView android:id="@+id/tvAvailDayAfter" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="16sp"
+                        android:drawableEnd="@android:drawable/ic_menu_edit" android:drawablePadding="8dp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Booking Toggle Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Enable Appointments"
+                            android:textSize="16sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Allow patients to book appointments"
+                            android:textSize="13sp"
+                            android:textColor="@color/grey_600" />
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/switchBooking"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Logout Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Logout"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/status_red"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

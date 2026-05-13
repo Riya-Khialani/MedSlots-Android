@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Appointment Details"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/grey_300"
+        android:layout_marginBottom="12dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Patient Name:" android:textStyle="bold" android:textSize="14sp" />
+    <TextView android:id="@+id/tvDetailName" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="8dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Contact:" android:textStyle="bold" android:textSize="14sp" />
+    <TextView android:id="@+id/tvDetailContact" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="8dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Date:" android:textStyle="bold" android:textSize="14sp" />
+    <TextView android:id="@+id/tvDetailDate" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="8dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Time:" android:textStyle="bold" android:textSize="14sp" />
+    <TextView android:id="@+id/tvDetailTime" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="8dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Clinic:" android:textStyle="bold" android:textSize="14sp" />
+    <TextView android:id="@+id/tvDetailClinic" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="16sp" android:layout_marginBottom="24dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Close"
+        android:layout_gravity="center" />
+</LinearLayout>

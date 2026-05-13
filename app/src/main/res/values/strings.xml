@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedSlots</string>
+    <string name="welcome_title">MedSlots</string>
+    <string name="welcome_subtitle">Book Your Medical Appointments Easily</string>
+    <string name="doctor_login">Doctor Login</string>
+    <string name="patient_login">Patient Login</string>
+    <string name="doctor_signup">Doctor Sign Up</string>
+    <string name="patient_signup">Patient Sign Up</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="contact_hint">Contact Number</string>
+    <string name="clinic_name_hint">Clinic Name</string>
+    <string name="location_hint">Location</string>
+    <string name="specialization_hint">Specialization</string>
+    <string name="qualification_hint">Qualification</string>
+    <string name="experience_hint">Years of Experience</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="select_time_slot">Select a time slot</string>
+    <string name="no_appointments">No appointments found</string>
+    <string name="search_doctors">Search doctors by name, specialty, or location…</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="day_after">Day After</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="refresh">Refresh</string>
+    <string name="upload">Upload</string>
+    <string name="add_reports">Add New Reports</string>
+    <string name="no_reports">No reports uploaded yet</string>
+    <string name="availability_today">Set Today\'s Availability</string>
+    <string name="availability_tomorrow">Set Tomorrow\'s Availability</string>
+    <string name="availability_day_after">Set Day After\'s Availability</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_reports">Upload Records</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".MedSlotsApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MedSlots"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".ui.welcome.WelcomeActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MedSlots.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.auth.DoctorSignupActivity" android:theme="@style/Theme.MedSlots.NoActionBar" />
+        <activity android:name=".ui.auth.DoctorLoginActivity" android:theme="@style/Theme.MedSlots.NoActionBar" />
+        <activity android:name=".ui.auth.PatientSignupActivity" android:theme="@style/Theme.MedSlots.NoActionBar" />
+        <activity android:name=".ui.auth.PatientLoginActivity" android:theme="@style/Theme.MedSlots.NoActionBar" />
+        <activity android:name=".ui.doctor.DoctorDashboardActivity" />
+        <activity android:name=".ui.patient.PatientDashboardActivity" />
+        <activity android:name=".ui.patient.DoctorDetailsActivity" />
+        <activity android:name=".ui.patient.PatientProfileActivity" />
+        <activity android:name=".ui.patient.UploadReportsActivity" />
+        <activity android:name=".ui.patient.AppointmentHistoryActivity" />
+        <activity android:name=".ui.patient.NearbyDoctorsMapActivity" android:theme="@style/Theme.MedSlots.NoActionBar" />
+
+    </application>
+</manifest>
